@@ -1,16 +1,14 @@
-## Hi there 👋
+##👋 Hello guys, I'm Saleh. Nice to meet ya! 
 
-<!--
-**SalehDG/SalehDG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an AI Automation Engineer with a background in Computer Technology, currently working as an R&D Staff. I really loved finding problem then i fix it by building self-hosted agentic workflows!.
 
-Here are some ideas to get you started:
+### 🛠️ Core Focus
+*   **AI Orchestration:** n8n, LangChain, LangGraph
+*   **LLM Integration:** Google Gemini, API implementation
+*   **Deployment & Infrastructure:** Docker, VPS (Linux), RBAC implementations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Flagship Project
+*   **[Folin](https://github.com/SalehDG/Folin):** A self-hosted WhatsApp AI Assistant deployed via Docker on a 2GB RAM VPS. Built with n8n and Gemini Flash-Lite, it features custom RBAC (Role-Based Access Control) using switch nodes and full Google Workspace integration (Calendar/Tasks). Refactored from a multi-agent to a high-efficiency single-agent architecture.
+
+### 🔗 Connect
+*   **LinkedIn:** www.linkedin.com/in/salehdg
