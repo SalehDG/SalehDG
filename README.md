@@ -1,6 +1,6 @@
 ## 👋 Hello guys, I'm Saleh. Nice to meet ya! 
 
-I am an AI Automation Engineer with a background in Computer Technology, currently working as an R&D Staff. I really loved finding problem then i fix it by building self-hosted agentic workflows!.
+I am an AI Automation Engineer with a background in Computer Technology, currently working as an R&D Staff. I really loved finding problem then fix it by building self-hosted agentic workflows!.
 
 ### 🛠️ Core Focus
 *   **AI Orchestration:** n8n, LangChain, LangGraph
